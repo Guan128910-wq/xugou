@@ -5,6 +5,10 @@ compatibility_flags = ["nodejs_compat"]
 
 minify = true # 生产环境压缩代码
 
+routes = [
+  { pattern = "xugou.guange.top", custom_domain = true }
+]
+
 # 添加定时触发器，每分钟执行一次监控检查
 [triggers]
 crons = ["* * * * *"]
