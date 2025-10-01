@@ -16,7 +16,7 @@ crons = ["* * * * *"]
 [[d1_databases]]
 binding = "DB"
 database_name = "xugou"
-database_id = "6def4e56-8e7a-4f8b-a580-b9333b7e65d9"
+database_id = "4f01cc6c-4251-46fb-ad98-6b3250724c8a"
 
 [assets]
 binding = "ASSETS"
